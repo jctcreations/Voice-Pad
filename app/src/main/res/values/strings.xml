@@ -1,0 +1,136 @@
+<resources>
+    <string name="app_name">VoicePad</string>
+    <string name="app_subtitle">Speech Studio</string>
+    <string name="share_read_aloud_label">Read with VoicePad</string>
+
+    <!-- Navigation & Modes -->
+    <string name="tab_speak">Speak</string>
+    <string name="tab_transcribe">Transcribe</string>
+    <string name="tab_converse">Converse</string>
+    <string name="tab_phrases">Library</string>
+
+    <!-- Speak (Text-to-Speech) -->
+    <string name="speak_card_title">Text to Speech</string>
+    <string name="speak_placeholder">Type, paste, or share anything you want spoken aloud…</string>
+    <string name="speak_read_along">Read-along preview</string>
+    <string name="action_speak">Speak</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_previous_sentence">Previous sentence</string>
+    <string name="action_next_sentence">Next sentence</string>
+    <string name="action_export_wav">Export WAV</string>
+    <string name="action_exporting">Exporting…</string>
+    <string name="action_save_to_library">Save</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_share">Share</string>
+    <string name="action_dictate_into">Dictate</string>
+    <string name="label_speech_rate">Speed</string>
+    <string name="label_speech_pitch">Pitch</string>
+    <string name="label_voice">Voice</string>
+    <string name="label_default_voice">System Default</string>
+    <string name="label_words_chars">%1$d words • %2$d chars</string>
+    <string name="label_sentence_progress">Sentence %1$d of %2$d</string>
+    <string name="tts_status_ready">Engine ready</string>
+    <string name="tts_status_initializing">Initializing voice engine…</string>
+    <string name="tts_status_speaking">Speaking aloud…</string>
+    <string name="tts_status_paused">Playback paused</string>
+    <string name="tts_status_unavailable">Text-to-Speech engine unavailable on this device</string>
+    <string name="voice_sheet_title">Choose Voice &amp; Language</string>
+    <string name="voice_search_hint">Filter by language or voice name…</string>
+    <string name="voice_network_badge">Online</string>
+    <string name="voice_offline_badge">Offline</string>
+    <string name="voice_filter_all">All Voices</string>
+    <string name="voice_filter_offline">Offline Only</string>
+    <string name="voice_quality_hd">HD</string>
+    <string name="voice_system_settings">TTS Settings</string>
+    <string name="voice_empty_filter">No matching voices found on this device.</string>
+    <string name="action_preview_voice">Test Voice</string>
+    <string name="voice_preview_sample">Hello! This is how I sound at your current speed and pitch.</string>
+    <string name="quick_presets_label">Quick test lines</string>
+    <string name="export_wav_success">Audio exported! Choose where to save or share.</string>
+    <string name="export_wav_failed">Unable to export WAV audio.</string>
+    <string name="saved_to_library">Saved to your local library</string>
+
+    <!-- Transcribe (Speech-to-Text) -->
+    <string name="transcribe_card_title">Speech to Text</string>
+    <string name="transcribe_placeholder">Tap the microphone below and start speaking…</string>
+    <string name="transcribe_listening">Listening… speak clearly</string>
+    <string name="transcribe_listening_continuous">Continuous listening active… tap to stop</string>
+    <string name="transcribe_processing">Processing speech…</string>
+    <string name="transcribe_ready">Tap mic to dictate</string>
+    <string name="action_start_listening">Start listening</string>
+    <string name="action_stop_listening">Stop listening</string>
+    <string name="action_speak_transcript">Speak Back</string>
+    <string name="action_send_to_speak">Edit in Speak</string>
+    <string name="action_use_system_dialog">Use System Voice Prompt</string>
+    <string name="label_continuous_mode">Hands-free loop</string>
+    <string name="label_append_mode">Append</string>
+    <string name="label_auto_speak">Auto-speak</string>
+    <string name="label_recognition_language">Speech Language</string>
+    <string name="mic_permission_title">Microphone Access Needed</string>
+    <string name="mic_permission_body">VoicePad needs microphone permission to transcribe your speech into text in real time.</string>
+    <string name="mic_permission_grant">Allow Microphone</string>
+    <string name="mic_permission_settings">Open Settings</string>
+    <string name="stt_unavailable_note">Live speech service not detected on this device. You can still try the system voice prompt if installed.</string>
+    <string name="stt_error_no_match">Didn\'t catch that. Try speaking a bit closer to the mic.</string>
+    <string name="stt_error_audio">Audio recording error occurred.</string>
+    <string name="stt_error_network">Speech service needs a network connection for this language.</string>
+    <string name="stt_error_generic">Could not recognize speech (code %1$d).</string>
+
+    <!-- Conversation Mode -->
+    <string name="converse_partner_label">Partner View</string>
+    <string name="converse_you_label">Your Voice Pad</string>
+    <string name="converse_flip_screen">Flip Top 180°</string>
+    <string name="converse_partner_placeholder">Replies you speak or captions they dictate appear here in large print.</string>
+    <string name="converse_reply_hint">Type a reply to speak aloud…</string>
+    <string name="converse_listen_partner">Listen to Them</string>
+    <string name="converse_stop_listening">Stop Mic</string>
+    <string name="converse_quick_replies">Pinned Quick Replies</string>
+
+    <!-- AI Polish & Translate -->
+    <string name="action_ai_polish">Polish &amp; Translate</string>
+    <string name="ai_sheet_title">Polish &amp; Translate</string>
+    <string name="ai_firebase_notice">Sample preview mode: Live Gemini cleanup, tone rewriting, and translation require Firebase AI Logic.</string>
+    <string name="ai_action_punctuate">Clean &amp; Punctuate</string>
+    <string name="ai_action_professional">Professional Tone</string>
+    <string name="ai_action_casual">Friendly Tone</string>
+    <string name="ai_action_concise">Make Concise</string>
+    <string name="ai_translate_label">Translate To</string>
+    <string name="ai_apply_result">Apply Text</string>
+    <string name="ai_speak_result">Speak Result</string>
+
+    <!-- Library (Phraseboards & Saved Transcripts) -->
+    <string name="library_search_hint">Search saved phrases &amp; transcripts…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_phraseboard">Phraseboard</string>
+    <string name="filter_history">Transcripts</string>
+    <string name="action_add_phrase">New Phrase</string>
+    <string name="dialog_add_phrase_title">Add to Phraseboard</string>
+    <string name="label_phrase_title">Title</string>
+    <string name="label_phrase_category">Category</string>
+    <string name="label_phrase_body">Phrase text</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_pin">Pin phrase</string>
+    <string name="action_unpin">Unpin phrase</string>
+    <string name="action_delete">Delete</string>
+    <string name="empty_library_title">No matching items</string>
+    <string name="empty_library_body">Save spoken lines, dictate transcripts, or add custom quick-reply phrases for offline access anytime.</string>
+    <string name="badge_tts">Spoken</string>
+    <string name="badge_stt">Dictated</string>
+    <string name="badge_phraseboard">Phrase</string>
+    <string name="action_load_in_speak">Load</string>
+    <string name="action_replay">Replay</string>
+    <string name="copied_feedback">Copied to clipboard</string>
+    <string name="pasted_feedback">Pasted from clipboard</string>
+    <string name="clipboard_empty">Clipboard is empty</string>
+    <string name="shared_text_loaded">Shared text loaded into VoicePad</string>
+
+    <!-- Background Playback Notification -->
+    <string name="playback_channel_name">Speech Playback</string>
+    <string name="playback_channel_desc">Controls for active text-to-speech playback</string>
+    <string name="playback_notif_title">VoicePad Speaking</string>
+</resources>

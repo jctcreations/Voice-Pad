@@ -1,0 +1,6 @@
+{
+  "name": "VoicePad",
+  "description": "Text-to-speech and speech-to-text studio with live audio visualization, customizable voices, and instant read-back.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
